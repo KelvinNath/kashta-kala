@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration (SDK path — do not commit)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# Kotlin
+.kotlin/
+
+# Outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Misc
+.DS_Store
+captures/
